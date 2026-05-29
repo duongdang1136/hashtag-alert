@@ -140,8 +140,15 @@ class TikTokScraper:
         # Remove @ if present
         username = username.lstrip('@')
         
-        # Use yt-dlp directly (TikTokApi requires complex Playwright setup)
-        return self.get_user_videos_with_ytdlp(username, count)
+        # Use yt-dlp directly, but run it in an executor so it doesn't block the async event loop
+        import asyncio
+        loop = asyncio.get_running_loop()
+        return await loop.run_in_executor(
+            None,
+            self.get_user_videos_with_ytdlp,
+            username,
+            count
+        )
     
     async def check_new_posts(
         self,
