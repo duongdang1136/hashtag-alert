@@ -1,0 +1,16 @@
+services:
+  tiktok-alert:
+    image: ${HASHTAG_ALERT_IMAGE:?Set HASHTAG_ALERT_IMAGE to the published image}
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 30s
+    env_file:
+      - ${HASHTAG_ALERT_ENV_FILE:-/etc/pulselab/tiktok-alert.env}
+    environment:
+      LOG_LEVEL: ${HASHTAG_ALERT_LOG_LEVEL:-INFO}
+      TZ: Asia/Bangkok
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "3"

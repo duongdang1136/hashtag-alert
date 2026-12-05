@@ -24,12 +24,13 @@ Dùng token Telegram hiện tại khi thay thế dịch vụ. Chỉ chạy một
 
 ## Chạy dịch vụ bằng Docker Compose
 
-Từ thư mục Pulselab, đặt biến môi trường của bot trong `tiktok-alert.env` tại thư mục `PULSELAB_ENV_DIR` (mặc định là `/etc/pulselab`).
+GitHub Actions build và publish image Linux amd64 lên GHCR khi có commit trên `master`. Tag của image là SHA đầy đủ của commit. VPS đọc cấu hình bot từ `/etc/pulselab/tiktok-alert.env`. Với gói private, đăng nhập GHCR trên VPS bằng token có quyền `read:packages` trước khi pull.
 
 ```sh
-docker compose build tiktok-alert
-docker compose up -d tiktok-alert
-docker compose logs -f tiktok-alert
+export HASHTAG_ALERT_IMAGE='ghcr.io/duongdang1136/hashtag-alert:<commit-sha>'
+docker compose -p hashtag-alert -f compose.production.yaml pull tiktok-alert
+docker compose -p hashtag-alert -f compose.production.yaml up -d --no-build tiktok-alert
+docker compose -p hashtag-alert -f compose.production.yaml logs -f tiktok-alert
 ```
 
 ## Kiểm tra local
