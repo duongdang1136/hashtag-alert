@@ -1,0 +1,148 @@
+[
+  {
+    "hashtags": [
+      "Review",
+      "SanPhamHot",
+      "GiaDungThongMinh"
+    ],
+    "history": [
+      [
+        "review",
+        "unbox"
+      ],
+      [
+        "review"
+      ],
+      [
+        "review",
+        "unbox"
+      ],
+      [
+        "travel"
+      ]
+    ],
+    "description": "Review gia dung tren TikTok Shop",
+    "limit": 10,
+    "analysis": {
+      "new": [
+        "sanphamhot",
+        "giadungthongminh"
+      ],
+      "repeated": [
+        "review"
+      ],
+      "topics": [
+        "Review",
+        "Gia dụng",
+        "TikTok Shop"
+      ]
+    },
+    "top": [
+      {
+        "hashtag": "review",
+        "post_count": 3
+      },
+      {
+        "hashtag": "unbox",
+        "post_count": 2
+      },
+      {
+        "hashtag": "travel",
+        "post_count": 1
+      }
+    ]
+  },
+  {
+    "hashtags": [
+      " #REVIEW ",
+      "##review",
+      "CôngNghệ",
+      "#ETH",
+      "health",
+      "#"
+    ],
+    "history": [
+      [
+        "review",
+        "review",
+        "ETH"
+      ],
+      [
+        "review",
+        "ETH"
+      ],
+      [
+        "review"
+      ]
+    ],
+    "description": "Skincare và ẩm thực",
+    "limit": 8,
+    "analysis": {
+      "new": [
+        "côngnghệ",
+        "health"
+      ],
+      "repeated": [
+        "review",
+        "eth"
+      ],
+      "topics": [
+        "Review",
+        "Crypto",
+        "Làm đẹp",
+        "Công nghệ"
+      ]
+    },
+    "top": [
+      {
+        "hashtag": "review",
+        "post_count": 3
+      },
+      {
+        "hashtag": "eth",
+        "post_count": 2
+      }
+    ]
+  },
+  {
+    "hashtags": [
+      "unhealthy",
+      "cryptoNews",
+      "  #Travel  "
+    ],
+    "history": [
+      []
+    ],
+    "description": "healthy specialty",
+    "limit": 0,
+    "analysis": {
+      "new": [
+        "unhealthy",
+        "cryptonews",
+        "travel"
+      ],
+      "repeated": [],
+      "topics": [
+        "Crypto",
+        "Du lịch"
+      ]
+    },
+    "top": []
+  },
+  {
+    "hashtags": [],
+    "history": [],
+    "description": "BTC, Fashion, và Forex",
+    "limit": 10,
+    "analysis": {
+      "new": [],
+      "repeated": [],
+      "topics": [
+        "Crypto",
+        "Tài chính",
+        "Thời trang"
+      ]
+    },
+    "top": []
+  }
+]
