@@ -19,7 +19,7 @@ jobs:
       - name: Build and verify image
         run: |
           image="ghcr.io/${GITHUB_REPOSITORY,,}:$GITHUB_SHA"
-          docker build --platform linux/amd64 \
+          docker build --platform linux/amd64 --provenance=false \
             --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
             --label "org.opencontainers.image.revision=$GITHUB_SHA" \
             --tag "$image" .
